@@ -1,5 +1,5 @@
 * {
-    font-family: s;
+    font-family: 'Montserrat', sans-serif;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -66,8 +66,32 @@ nav {
     display: none;
 }
 
+.navigation a:hover,
+.navigation a:active {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.navigation a:hover .nav-icon-mobile,
+.navigation a:active .nav-icon-mobile {
+    filter: brightness(0.5);
+    transform: scale(2);
+}
+
 /* --- NAVIGATION - FOR MOBILE --- */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 786px) {
+
+    .navigation {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+        padding: 8px;
+
+    }
+
+    .school-logo-icon {
+        display: none;
+    }
 
     .nav-text-desktop,
     .school-logo p {
@@ -80,10 +104,8 @@ nav {
         height: 24px;
     }
 
-    .navigation {
-        gap: 24px;
 
-    }
+
 }
 
 /* --- HERO --- */
@@ -105,11 +127,11 @@ nav {
     align-items: center;
     padding: 0 24px;
     margin: 32px;
-    flex: 1;
+    flex: 3;
 }
 
 .hero-left img {
-    flex: 1;
+    flex: 3;
     width: 60%;
     height: auto;
 }
@@ -118,9 +140,9 @@ nav {
     display: flex;
     flex-direction: column;
     align-items: left;
-    padding: 0 24px;
-    margin: 32px;
-    flex: 1;
+    padding: 0;
+    margin: 24px;
+    flex: 2;
 }
 
 .hero-right h1 {
@@ -131,7 +153,7 @@ nav {
 
 .hero-right p {
     font-size: 18px;
-    margin: 24px;
+    margin: 24px 0;
     color: var(--dark-grey);
 }
 
@@ -141,6 +163,11 @@ nav {
     padding: 24px 24px;
     text-align: center;
     text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--light-grey);
 }
 
 .hero-right a {
@@ -148,7 +175,7 @@ nav {
 }
 
 /* --- HERO - FOR MOBILE --- */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 786px) {
 
     .hero-container {
         flex-direction: column;
@@ -187,7 +214,7 @@ nav {
     text-align: left;
     justify-content: left;
     flex: 3;
-    padding: 32px;
+    padding: 24px 24px;
     gap: 16px;
 
 }
@@ -195,21 +222,26 @@ nav {
 .information-left img {
     width: 100%;
     height: auto;
-    margin: 24px;
+    margin: 32x;
 }
 
-information-left h2 {
-    padding: 24px 24px;
+.information-left h2 {
+    padding-top: 32px;
+}
+
+.information-left span {
+    padding: 24px 0;
 }
 
 .information-left p {
-    font-size: medium;
-    padding: 24px 24px;
+    padding: 24px 0;
 }
 
 .information-right {
     display: flex;
     flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
     flex: 2;
     border-top: 1px solid #ececec;
     padding: 32px;
@@ -219,13 +251,13 @@ information-left h2 {
 .information-right-list {
     display: flex;
     align-items: center;
-    gap: 16px;
-    padding-bottom: 16px;
+    margin: 32px;
 }
 
 .information-right img {
     width: 35%;
     height: auto;
+
 }
 
 .information-right-mobile {
@@ -233,11 +265,29 @@ information-left h2 {
 }
 
 .information-right-content {
-    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 24px;
+}
+
+.information-right-content h4,
+.information-right-content p,
+.information-right-content a {
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    display: block;
+}
+
+.information-right-content p,
+.information-right-content a {
+    font-size: small;
+    padding-top: 8px;
 }
 
 /* --- INFORMATION - FOR MOBILE --- */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 786px) {
 
     .information-left {
         display: none;
@@ -248,6 +298,7 @@ information-left h2 {
         flex-direction: column;
         align-items: flex-start;
         padding: 32px 16 px;
+        width: 100%;
     }
 
     .information-right-list {
@@ -326,18 +377,18 @@ information-left h2 {
     font-weight: bold;
     color: var(--light-grey);
     margin-bottom: 8px;
-    padding: 16px 16px 24px 16px;
+    padding: 0px 16px 8px 16px;
 }
 
 .learning-list-item span {
     font-size: 14px;
     color: var(--light-grey);
     margin-bottom: 8px;
-    padding: 16px 16px 24px 16px;
+    padding: 0px 16px 8px 16px;
 }
 
 /* --- LEARNING - FOR MOBILE --- */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 786px) {
 
     .learning-container {
         padding: 16px;
@@ -380,7 +431,7 @@ information-left h2 {
 
 .thesis-container {
     color: var(--white);
-    padding: 32px;
+    padding: 32px 24px;
 }
 
 .thesis-title {
@@ -391,7 +442,7 @@ information-left h2 {
 
 .thesis-content {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     padding: 32px 24px;
     height: auto;
@@ -400,7 +451,7 @@ information-left h2 {
 .thesis-video {
     width: 100%;
     height: auto;
-    padding: 24px 24px;
+    padding: 32px 24px;
 }
 
 .thesis-main {
@@ -410,19 +461,25 @@ information-left h2 {
 
 }
 
-.thesis-main-text {
+.thesis-main-text h3,
+p {
     color: var(--dark-grey);
-    text-align: center;
+    text-align: left;
+    padding: 12px 24px;
+}
+
+.thesis-main-text p {
+    font-size: small;
 }
 
 .thesis-right {
     display: flex;
-    align-items: center;
     flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
     flex: 2;
     border-top: 1px solid white;
-    padding: 32px;
-    gap: 16px;
+
 }
 
 .thesis-right-item img {
@@ -431,17 +488,28 @@ information-left h2 {
 }
 
 .thesis-right-item {
-    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    width: 100%;
+
 }
 
-.thesis-right-item h5,
-p {
+.thesis-right-text h4 {
     color: var(--dark-grey);
+    padding: 0 16px 8px 8px;
+}
+
+.thesis-right-text p {
+    font-size: small;
+    color: var(--dark-grey);
+    padding: 0 16px 8px 8px;
 }
 
 
 /* --- THESIS - FOR MOBILE --- */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 786px) {
 
     .thesis-main-text {
         display: none;
@@ -488,8 +556,8 @@ footer {
     text-decoration: underline;
 }
 
-/* --- MOBILE RESPONSIVENESS --- */
-@media only screen and (max-width: 768px) {
+/* --- FOOTER - FOR MOBILE --- */
+@media only screen and (max-width: 786px) {
     footer {
         flex-direction: column;
         height: auto;
