@@ -1,0 +1,503 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark-grey: rgb(47, 46, 47);
+    --light-grey: rgb(71, 70, 71);
+    --lighter-grey: rgb(123, 123, 123);
+    --lightest-grey: rgb(213, 211, 211);
+    --white: #ffffff;
+    --border-color: #ececec;
+}
+
+
+/* --- Navigation --- */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    height: 64px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.school-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: black;
+}
+
+.school-logo-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.school-logo p {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.school-logo span {
+    font-weight: normal;
+}
+
+.navigation {
+    display: flex;
+    gap: 16px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: var(--dark-grey);
+}
+
+
+.nav-icon-mobile {
+    display: none;
+}
+
+/* --- NAVIGATION - FOR MOBILE --- */
+@media only screen and (max-width: 768px) {
+
+    .nav-text-desktop,
+    .school-logo p {
+        display: none;
+    }
+
+    .nav-icon-mobile {
+        display: block;
+        width: 24px;
+        height: 24px;
+    }
+
+    .navigation {
+        gap: 24px;
+
+    }
+}
+
+/* --- HERO --- */
+/* --- HERO --- */
+/* --- HERO --- */
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 32 24px;
+    height: auto;
+    background: var(--lighter-grey);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero-left {
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    margin: 32px;
+    flex: 1;
+}
+
+.hero-left img {
+    flex: 1;
+    width: 60%;
+    height: auto;
+}
+
+.hero-right {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding: 0 24px;
+    margin: 32px;
+    flex: 1;
+}
+
+.hero-right h1 {
+    font-size: 28px;
+    margin-bottom: 24px;
+    color: var(--dark-grey);
+}
+
+.hero-right p {
+    font-size: 18px;
+    margin-bottom: 24px;
+    color: var(--dark-grey);
+}
+
+.hero-right button {
+    color: var(--dark-grey);
+    padding: 8px;
+}
+
+.hero-right a {
+    font-size: x-small;
+}
+
+/* --- HERO - FOR MOBILE --- */
+@media only screen and (max-width: 768px) {
+
+    .hero-container {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .hero-left {
+        order: -1;
+    }
+
+    .hero-right {
+        padding: 32px 16px;
+    }
+
+    .hero-right h1 {
+        font-size: 32px;
+    }
+}
+
+/* --- INFORMATION --- */
+/* --- INFORMATION --- */
+/* --- INFORMATION --- */
+
+.information-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 32px 24px;
+    height: auto;
+    color: var(--lighter-grey);
+}
+
+.information-left {
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+
+}
+
+.information-left img {
+    width: 100%;
+    height: auto;
+    margin: 24px;
+}
+
+/*.information-left h2 {
+    padding-bottom: 24px;
+}*/
+
+.information-left p {
+    font-size: medium;
+    padding: 24px;
+}
+
+.information-right {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+    border-top: 1px solid #ececec;
+    padding: 32px;
+    gap: 16px;
+}
+
+.information-right-list {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 16px;
+}
+
+.information-right img {
+    width: 35%;
+    height: auto;
+}
+
+.information-right-mobile {
+    display: none;
+}
+
+.information-right-content {
+    flex: 1;
+}
+
+/* --- INFORMATION - FOR MOBILE --- */
+@media only screen and (max-width: 768px) {
+
+    .information-left {
+        display: none;
+    }
+
+    .information-right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 16 px;
+    }
+
+    .information-right-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .information-right img {
+        width: 100%;
+        height: auto;
+    }
+
+    .information-right-desktop {
+        display: none;
+    }
+
+    .information-right-mobile {
+        display: flex;
+    }
+
+    .information-right-content {
+        padding: 16px;
+
+    }
+
+}
+
+
+/* --- LEARNING --- */
+/* --- LEARNING --- */
+/* --- LEARNING --- */
+
+.learning-container {
+    background-color: var(--lightest-grey);
+    padding: 32px 0;
+
+}
+
+.learning-container h2 {
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 32px;
+    color: var(--dark-grey);
+}
+
+.learning-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding: 32px 72px;
+    margin: 0 auto;
+}
+
+.learning-list-item {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.learning-list-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.learning-list-item h4 {
+    font-size: 24px;
+    color: var(--dark-grey);
+    padding: 16px 16px 24px 16px;
+}
+
+.learning-list-item p {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--light-grey);
+    margin-bottom: 8px;
+    padding: 16px 16px 24px 16px;
+}
+
+.learning-list-item span {
+    font-size: 14px;
+    color: var(--light-grey);
+    margin-bottom: 8px;
+    padding: 16px 16px 24px 16px;
+}
+
+/* --- LEARNING - FOR MOBILE --- */
+@media only screen and (max-width: 768px) {
+
+    .learning-container {
+        padding: 16px;
+    }
+
+    .learning-list {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 16 px;
+    }
+
+    .learning-list-item {
+        width: 100%;
+        background-color: var(--light-grey)
+    }
+
+    .learning-list-item img {
+        display: none;
+    }
+
+    .learning-list-item p,
+    learning-list-item span {
+        display: none;
+    }
+
+    .learning-list-item h4 {
+        padding: 16px;
+        /* align-self: ; 
+        DON'T FORGET TO DO THIS 
+        DON'T KNOW WHAT TO USE TToTT
+        */
+
+    }
+}
+
+
+
+
+/* --- THESIS --- */
+/* --- THESIS --- */
+/* --- THESIS --- */
+
+.thesis-container {
+    color: var(--white);
+    padding: 32px;
+}
+
+.thesis-title {
+    font-weight: bold;
+    color: var(--dark-grey);
+    text-align: center;
+}
+
+.thesis-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 32px 24px;
+    height: auto;
+}
+
+.thesis-video {
+    width: 100%;
+    height: auto;
+    padding: 24px 24px;
+}
+
+.thesis-main {
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+
+}
+
+.thesis-main-text {
+    color: var(--dark-grey);
+    text-align: justify;
+}
+
+.thesis-right {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex: 2;
+    border-top: 1px solid #ececec;
+    padding: 32px;
+    gap: 16px;
+}
+
+.thesis-right-item img {
+    width: 35%;
+    height: auto;
+}
+
+.thesis-right-item {
+    flex: 1;
+}
+
+.thesis-right-item h5,
+p {
+    color: var(--dark-grey);
+}
+
+
+/* --- THESIS - FOR MOBILE --- */
+@media only screen and (max-width: 768px) {
+
+    .thesis-main-text {
+        display: none;
+    }
+
+    .thesis-right {
+        display: none;
+    }
+
+    .thesis-main video {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+/* --- FOOTER --- */
+/* --- FOOTER --- */
+/* --- FOOTER --- */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    height: 64px;
+    background-color: var(--white);
+    border-top: 1px solid #ececec;
+    color: var(--light-grey);
+    font-size: 12px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--light-grey);
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media only screen and (max-width: 768px) {
+    footer {
+        flex-direction: column;
+        /* Stack the copyright and links */
+        height: auto;
+        padding: 24px 16px;
+        gap: 16px;
+        align-items: flex-start;
+        /* Align everything to the left for mobile */
+    }
+
+    /* On some mobile designs for this project, 
+       the links are hidden or moved to a menu. 
+       If you want them visible but stacked: */
+    .footer-links {
+        width: 100%;
+        border-top: 1px solid #ececec;
+        padding-top: 16px;
+    }
+}
