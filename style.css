@@ -1,17 +1,20 @@
 * {
-    font-family: sans-serif;
+    font-family: s;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
 :root {
+    --darker-grey: rgb(21, 21, 21);
     --dark-grey: rgb(47, 46, 47);
     --light-grey: rgb(71, 70, 71);
     --lighter-grey: rgb(123, 123, 123);
     --lightest-grey: rgb(213, 211, 211);
     --white: #ffffff;
     --border-color: #ececec;
+    --font-display: Arial, Helvetica, sans-serif;
+    --font-body: "Source Sans 3", sans-serif;
 }
 
 
@@ -121,24 +124,27 @@ nav {
 }
 
 .hero-right h1 {
-    font-size: 28px;
-    margin-bottom: 24px;
+    font-size: 32px;
+    margin: 24px;
     color: var(--dark-grey);
 }
 
 .hero-right p {
     font-size: 18px;
-    margin-bottom: 24px;
+    margin: 24px;
     color: var(--dark-grey);
 }
 
-.hero-right button {
-    color: var(--dark-grey);
-    padding: 8px;
+.hero-button {
+    color: var(--white);
+    background-color: var(--darker-grey);
+    padding: 24px 24px;
+    text-align: center;
+    text-decoration: none;
 }
 
 .hero-right a {
-    font-size: x-small;
+    font-size: 18px;
 }
 
 /* --- HERO - FOR MOBILE --- */
@@ -178,7 +184,11 @@ nav {
 .information-left {
     display: flex;
     flex-direction: column;
+    text-align: left;
+    justify-content: left;
     flex: 3;
+    padding: 32px;
+    gap: 16px;
 
 }
 
@@ -188,13 +198,13 @@ nav {
     margin: 24px;
 }
 
-/*.information-left h2 {
-    padding-bottom: 24px;
-}*/
+information-left h2 {
+    padding: 24px 24px;
+}
 
 .information-left p {
     font-size: medium;
-    padding: 24px;
+    padding: 24px 24px;
 }
 
 .information-right {
@@ -288,7 +298,7 @@ nav {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 32px;
-    padding: 32px 72px;
+    padding: 32px 32px;
     margin: 0 auto;
 }
 
@@ -296,6 +306,7 @@ nav {
     background-color: #ffffff;
     display: flex;
     flex-direction: column;
+    padding: 32px;
 }
 
 .learning-list-item img {
@@ -336,12 +347,12 @@ nav {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        padding: 32px 16 px;
+        padding: 32px 16px;
     }
 
     .learning-list-item {
         width: 100%;
-        background-color: var(--light-grey)
+        background-color: var(--lighter-grey);
     }
 
     .learning-list-item img {
@@ -349,17 +360,14 @@ nav {
     }
 
     .learning-list-item p,
-    learning-list-item span {
+    .learning-list-item span {
         display: none;
     }
 
     .learning-list-item h4 {
-        padding: 16px;
-        /* align-self: ; 
-        DON'T FORGET TO DO THIS 
-        DON'T KNOW WHAT TO USE TToTT
-        */
-
+        padding: 8px;
+        align-self: left;
+        color: var(--light-grey);
     }
 }
 
@@ -404,7 +412,7 @@ nav {
 
 .thesis-main-text {
     color: var(--dark-grey);
-    text-align: justify;
+    text-align: center;
 }
 
 .thesis-right {
@@ -412,7 +420,7 @@ nav {
     align-items: center;
     flex-direction: column;
     flex: 2;
-    border-top: 1px solid #ececec;
+    border-top: 1px solid white;
     padding: 32px;
     gap: 16px;
 }
@@ -461,7 +469,7 @@ footer {
     padding: 16px 24px;
     height: 64px;
     background-color: var(--white);
-    border-top: 1px solid #ececec;
+    border-top: 1px solid white;
     color: var(--light-grey);
     font-size: 12px;
 }
@@ -484,17 +492,12 @@ footer {
 @media only screen and (max-width: 768px) {
     footer {
         flex-direction: column;
-        /* Stack the copyright and links */
         height: auto;
         padding: 24px 16px;
         gap: 16px;
         align-items: flex-start;
-        /* Align everything to the left for mobile */
     }
 
-    /* On some mobile designs for this project, 
-       the links are hidden or moved to a menu. 
-       If you want them visible but stacked: */
     .footer-links {
         width: 100%;
         border-top: 1px solid #ececec;
